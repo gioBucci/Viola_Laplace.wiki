@@ -15,5 +15,6 @@ The project focuses on identifying the conditions that prevent dendrite penetrat
 ## Advisor: W.Craig Carter
 
 The model has three components
-1. Solve the Laplace equation in the solid electrolyte domain to determine the current density of Li plating. The boundary conditions at the cathode side can be chosen to be applied voltage or applied current density. At the anode a mixed (Robin) boundary condition is set 
+1. Solve the Laplace equation in the solid electrolyte domain to determine the current density of Li plating. The boundary conditions at the cathode side can be chosen to be applied voltage or applied current density. At the anode a mixed (Robin) boundary condition is set. This is equivalent to a linearized Butler-Vomer condition and it allows to incorporate the effect interfacial (electrolyte/lithium) resistance.
+Solve the growth problem of Li plating. Based on the local current density the deposition of Li 
 
