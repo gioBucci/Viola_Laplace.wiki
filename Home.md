@@ -1,0 +1,20 @@
+# Objective: Modeling of lithium metal plating on ceramic separators to enable high energy density Li-ion batteries
+
+## Project description:
+Viola_Laplace is a repository for a finite element model of solid-state Li-ion cells. The model includes multiple coupled physics: lithium deposition, electrochemical driving forces and mechanical stress.  
+
+## Problem Overview:
+The use lithium as a negative electrode in Li-ion batteries is desirable for the development of high energy batteries.
+Practical applications of Li metal anodes are hindered by cell shorting due to nonuniform Li deposition. Deposited lithium often exhibits ramified morphologies, commonly referred to as dendrites. As lithium is repeatedly plated on and stripped from substrates during charge/discharge, dendrites accumulate and eventually reach the cathode, causing the cell to short-circuit.
+After the short develops, the heat released in exothermic reactions between the electrodes and the liquid organic electrolyte often induces fire and even explosions. 
+With all-solid state batteries, the safety concern is addressed by replacing the flammable liquid electrolyte with a solid ceramic material. By physically occluding the dendrite path, solid electrolytes offer an opportunity to prevent destruction of the cell by shorting. 
+Promising results have been obtained experimentally but high energy density solid-state batteries are still far from commercialization.
+The project focuses on identifying the conditions that prevent dendrite penetration, particularly on understanding the role played by electrolyte properties in interaction with Li electro-deposition.
+
+## Developer: Giovanna Bucci
+## Advisor: W.Craig Carter
+
+The model has three components
+1. Solve the Laplace equation in the solid electrolyte domain to determine the current density of Li plating. The boundary conditions for this problem are d 
+
+
