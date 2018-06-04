@@ -24,6 +24,6 @@ Code: 2D_laplaceEQgrowth.cc (as stand-alone), also included in MechanicalSolver_
 3. Solve the mechanical equilibrium of the entire system: Li-metal anode + solid-electrolyte separator. Lithium deposition and the creation of new volume of material needs to be accommodated by the deformation of the electrolyte. Also Li-metal will deform in response to the external constraints. The stress field is calculated in both anode and electrolyte domain.
 Code: MechanicalSolver_2D.cc (main), PointHistory2D_mech.h and Material_NeoHook2D_mech.h (update gauss-point data such us stress), Parameters.cc (read input parameters), standard_tensors.h (tensor algebra operations).
 
-The solution is written in .vtk or .vtu files that can be opened with Paraview. 
+The solutions are written in .vtk or .vtu files that can be opened with Paraview. 
 The mesh is generated with external software and saved in gmsh format (.msh). 
-(Dealii has built-in functions to write output read-in meshes in various formats.) 
+(Dealii has built-in functions to write output and read-in meshes in various formats.) 
