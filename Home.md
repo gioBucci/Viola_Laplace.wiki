@@ -31,5 +31,6 @@ The mesh is generated with external software and saved in gmsh format (.msh).
 ## Next development steps:
 1. (Peter) Test the solution of the electric field (SolveLaplace2D_interfResist_applGradient.cc) with various inputs for interfacial resistance and replicate the results in the shared Results folder.
 2. (Peter) Currently the growth model (2D_laplaceEQgrowth.cc) is written for a uniform boundary velocity (corresponding to uniform Li plating). We eventually want to have non-uniform plating (function of the y-coordinate). This can be done using one of the built-in functions of dealii (something that approximates the current density predicted by SolveLaplace2D_interfResist_applGradient.cc) or passing a map of boundary nodes and values.
-3. (Giovanna) Check the coupling between mechanical equilibrium and growth. We may need an intermediate step. Currently the growth implies a smoothing of the mesh which leads to unphysical internal strains. We will need to separate the re-meshing from the physical growth.
-4. (Peter) Integrate the changes to the growth model (point 2) into the new mechanical solver (point 3).
+3. Write a Parameters.cc file for problem 1 so that we can avoid hard-coding parameters and mesh file names into SolveLaplace2D_interfResist_applGradient.cc
+4. (Giovanna) Check the coupling between mechanical equilibrium and growth. We may need an intermediate step. Currently the growth implies a smoothing of the mesh which leads to unphysical internal strains. We will need to separate the re-meshing from the physical growth.
+5. (Peter) Integrate the changes to the growth model (point 2) into the new mechanical solver (point 3).
