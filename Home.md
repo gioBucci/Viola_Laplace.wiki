@@ -27,3 +27,7 @@ Code: MechanicalSolver_2D.cc (main), PointHistory2D_mech.h and Material_NeoHook2
 The solutions are written in .vtk or .vtu files that can be opened with Paraview. 
 The mesh is generated with external software and saved in gmsh format (.msh). 
 (Dealii has built-in functions to write output and read-in meshes in various formats.) 
+
+## Next development steps:
+1. Test the solution of the electric field (SolveLaplace2D_interfResist_applGradient.cc) with various inputs for interfacial resistance and replicate the results in the shared Results folder.
+2. Currently the growth model (2D_laplaceEQgrowth.cc) is written for a uniform boundary velocity (corresponding to uniform Li plating). We eventually want to have non-uniform plating (function of the y-coordinate). This can be done using one of the built-in functions of dealii (something that approximates the current density predicted by SolveLaplace2D_interfResist_applGradient.cc) or passing a map of boundary nodes and values.
